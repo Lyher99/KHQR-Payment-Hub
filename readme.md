@@ -18,7 +18,7 @@ A Flask-based web application that generates Cambodia's KHQR (Bakong) payment QR
 
 1. **Clone the repository** (if not already done):
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/Lyher99/KHQR-Payment-Hub
    cd KHQR
    ```
 
